@@ -55,7 +55,7 @@ def write_lotto_lines_to_file(
 
 if __name__ == "__main__":
     # Example input: replace these with your own numbers
-    lotto_numbers = [1, 4, 5, 6, 9, 10, 12, 14, 16, 18, 23, 28, 32, 33]
+    lotto_numbers = [1, 9, 10, 14, 18, 28, 32, 40]
     powerball_numbers = [1, 2, 6, 8]
     lotto_size = 6  # Change this if your lotto uses a different number of main numbers
 
